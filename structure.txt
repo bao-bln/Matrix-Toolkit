@@ -1,0 +1,40 @@
+MatrixToolkit/
+│
+├── include/
+│   └── matrix_toolkit/
+│       │
+│       ├── core/
+│       │   ├── Matrix.hpp
+│       │   ├── Vector.hpp
+│       │   └── Tensor.hpp
+│       │
+│       ├── algebra/
+│       │   ├── Determinant.hpp
+│       │   ├── Inverse.hpp
+│       │   ├── Rank.hpp
+│       │   ├── Eigen.hpp
+│       │   ├── Diagonalization.hpp
+│       │   ├── GramSchmidt.hpp
+│       │   ├── QR.hpp
+│       │   └── SVD.hpp
+│       │
+│       ├── geometry/
+│       │   ├── Coordinate.hpp
+│       │   ├── Transformation.hpp
+│       │   ├── Rotation.hpp
+│       │   └── Projection.hpp
+│       │
+│       ├── robotics/
+│       │   ├── Kinematics.hpp
+│       │   └── DHParameters.hpp
+│       │
+│       └── uav/
+│           ├── Quaternion.hpp
+│           ├── Attitude.hpp
+│           └── CoordinateFrame.hpp
+│
+├── src/
+├── tests/
+├── examples/
+├── CMakeLists.txt
+└── README.md
