@@ -87,5 +87,18 @@ if(BUILD_TESTING AND MTK_BUILD_TESTS)
     NAME DeterminantTests
     COMMAND determinant_test
     )
+    
+    add_executable(rank_test
+    tests/rank_test.cpp
+    )
+
+    target_link_libraries(rank_test
+    PRIVATE MatrixToolkit::MatrixToolkit
+    )
+
+    add_test(
+    NAME RankTests
+    COMMAND rank_test
+    )
 
 endif()
