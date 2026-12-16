@@ -62,17 +62,30 @@ option(MTK_BUILD_TESTS
 
 if(BUILD_TESTING AND MTK_BUILD_TESTS)
 
-    add_executable(core_tests
-        tests/core_tests.cpp
+    add_executable(core_test
+        tests/core_test.cpp
     )
 
-    target_link_libraries(core_tests
+    target_link_libraries(core_test
         PRIVATE MatrixToolkit::MatrixToolkit
     )
 
     add_test(
         NAME CoreTests
-        COMMAND core_tests
+        COMMAND core_test
+    )
+
+    add_executable(determinant_test
+    tests/determinant_test.cpp
+    )
+
+    target_link_libraries(determinant_test
+    PRIVATE MatrixToolkit::MatrixToolkit
+    )
+
+    add_test(
+    NAME DeterminantTests
+    COMMAND determinant_test
     )
 
 endif()
